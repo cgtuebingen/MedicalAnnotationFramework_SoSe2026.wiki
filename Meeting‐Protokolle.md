@@ -67,4 +67,6 @@ meldet euch jederzeit bei uns.
 - Scrum Master: David
 
 **Nächste Schritte:**
-- Am 1. Sprint arbeiten 
+- Am 1. Sprint arbeiten
+- Projekt besser kennenlernen
+- Herausfinden wie viel man in einem Sprint schaffen kann
