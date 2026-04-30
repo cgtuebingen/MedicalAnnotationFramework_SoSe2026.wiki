@@ -51,3 +51,20 @@ meldet euch jederzeit bei uns.
 - Präsentation und Code durchschauen.
 - Überlegen woran man arbeiten möchte.
 
+
+### Meeting — 30.04.2026
+
+**Anwesend:** Alle 6 Studierende
+**Besprochenes:** 
+- Decision Log -> Gruppeneinteilung begründet
+- Definition of Done
+- Sprint-Ziel: Backlog abarbeiten
+
+**Entscheidungen:** 
+- Gruppenaufteilung und Issues ausgewählt
+- Project Board angelegt
+- Product Owner: Stiven
+- Scrum Master: David
+
+**Nächste Schritte:**
+- Am 1. Sprint arbeiten 
