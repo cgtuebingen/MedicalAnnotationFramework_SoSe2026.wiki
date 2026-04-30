@@ -2,20 +2,20 @@
 
 > Wird in Woche 3 (Sprint Design) vom Team gemeinsam ausgefüllt.
 
-## Gruppe 1 — [Name, Name]
+## Gruppe 1 — [Clara, Anouk]
 
-Zuständig für: ...
-
-Issues: ...
-
-## Gruppe 2 — [Name, Name]
-
-Zuständig für: ...
+Zuständig für: UI & Toolbar
 
 Issues: ...
 
-## Gruppe 3 — [Name, Name]
+## Gruppe 2 — [Tobias, Diksheetha]
 
-Zuständig für: ...
+Zuständig für: Annotation und Datenbank
+
+Issues: 
+
+## Gruppe 3 — [Stiven, David]
+
+Zuständig für: WSI & Zoom
 
 Issues: ...
