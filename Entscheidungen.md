@@ -8,4 +8,4 @@ und verhindert, dass dieselbe Diskussion zweimal geführt wird.
 
 | Datum | Entscheidung | Begründung | Verworfene Alternativen |
 |---|---|---|---|
-| TBD | ... | ... | ... |
+| 30.04. | Gruppenaufteilung | Gruppe 1 (UI & Toolbar): Interesse + Erfahrung VL UX  Gruppe 2 (Annotation & Datenbank):  | ... |
