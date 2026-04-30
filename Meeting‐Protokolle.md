@@ -63,6 +63,7 @@ meldet euch jederzeit bei uns.
 **Entscheidungen:** 
 - Gruppenaufteilung und Issues ausgewählt
 - Project Board angelegt
+- Review: von einer Person aus der eigenen Gruppe und mind. 1 weitere/r aus der anderen Gruppe
 - Product Owner: Stiven
 - Scrum Master: David
 
