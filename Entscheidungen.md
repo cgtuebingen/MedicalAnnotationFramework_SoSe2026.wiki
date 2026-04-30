@@ -8,4 +8,4 @@ und verhindert, dass dieselbe Diskussion zweimal geführt wird.
 
 | Datum | Entscheidung | Begründung | Verworfene Alternativen |
 |---|---|---|---|
-| 30.04. | Gruppenaufteilung | Gruppe 1 (UI & Toolbar): Interesse + Erfahrung VL UX <br> Gruppe 2 (Annotation & Datenbank):  <br> Gruppe 3 (WSI & Zoom)| ... |
+| 30.04. | Gruppenaufteilung | Gruppe 1 (UI & Toolbar): Interesse + Erfahrung VL UX <br> Gruppe 2 (Annotation & Datenbank): Annotations Probleme beheben & Ahnung von Datenbank <br> Gruppe 3 (WSI & Zoom)| ... |
