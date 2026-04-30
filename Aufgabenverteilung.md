@@ -6,7 +6,7 @@
 
 Zuständig für: UI & Toolbar
 
-Issues: ...
+Issues: [#5](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/5), [#8](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/8), [#10](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/10), [#11](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/11)
 
 ## Gruppe 2 — [Tobias, Diksheetha]
 
