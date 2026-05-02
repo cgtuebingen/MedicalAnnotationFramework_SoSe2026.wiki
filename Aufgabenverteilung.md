@@ -12,7 +12,7 @@ Issues: [#5](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/
 
 Zuständig für: Annotation und Datenbank
 
-Issues: 
+Issues: [#3](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/3), [#4](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/4)
 
 ## Gruppe 3 — [Stiven, David]
 
