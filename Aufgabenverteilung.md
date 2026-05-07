@@ -18,4 +18,4 @@ Issues: [#3](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/
 
 Zuständig für: WSI & Zoom
 
-Issues: #12 #13
+Issues: [#12](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/12) [#13](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/13)
