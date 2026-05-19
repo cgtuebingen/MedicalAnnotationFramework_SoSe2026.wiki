@@ -16,6 +16,6 @@ Issues: [#3](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/
 
 ## Gruppe 3 — [Stiven, David]
 
-Zuständig für: WSI & Zoom
+Zuständig für: WSI & Zoom & Sonstiges
 
-Issues: [#12](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/12) [#13](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/13)
+Issues: [#12](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/12) [#13](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/13) [25}(https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues/25)
