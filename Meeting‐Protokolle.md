@@ -71,3 +71,27 @@ meldet euch jederzeit bei uns.
 - Am 1. Sprint arbeiten
 - Projekt besser kennenlernen
 - Herausfinden wie viel man in einem Sprint schaffen kann
+
+
+### Meeting — 07.05.2026
+durchgeführt von David als Scrum-Master
+
+**Anwesend:** 
+Alle 6 Mitarbeiter + Anabel
+
+**Besprochenes:** zu Sprint 1
+- Review(25min): Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%201%22)
+- Retrospective(10min): MediaViewingWidgets, WSI, Zoom
+- Planning(25min): UX links und rechtsklick funktionsweise, PopUp Benennung, Polygon zurück, Präferenzen. Aufgabenverteilung für nächsten Sprint
+
+**Entscheidungen:** 
+- UX: Mit Linksklick(lk) Annotation machen (z.B. 2x lk für Rechteck, der nächste lk startet neues Rechteck) und Rechtsklick(rk) beendet Annotation (z.B.2x lk für Rechteck, dann rk damit sich PopUp zur Benennung öffnet) oder schließt Polygon ab.
+- Anouk nächster Scrum Master
+
+**Nächste Schritte:**
+- Tobias: Punktannotation korrigieren
+- Clara: Zoom Level Modular für alle Bilder, Begrenzung von Canvas Bewegung?
+- Diksheeta: PopUp, UX links/rechts Klick
+- Anouk: Move Toolbar, Issue erstellen für WSL Fehler
+- Stiven: Zoombegrenzung fertig, Zoomgeschw. (auch als Einstellung)
+- David: Settings unter Windows (Schriftfarben)
