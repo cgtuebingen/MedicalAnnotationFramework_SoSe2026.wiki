@@ -86,7 +86,7 @@ Alle 6 Mitarbeiter + Anabel
 
 **Entscheidungen:** 
 - UX: Mit Linksklick(lk) Annotation machen (z.B. 2x lk für Rechteck, der nächste lk startet neues Rechteck) und Rechtsklick(rk) beendet Annotation (z.B.2x lk für Rechteck, dann rk damit sich PopUp zur Benennung öffnet) oder schließt Polygon ab.
-- Anouk nächster Scrum Master
+- Clara nächster Scrum Master
 
 **Nächste Schritte:**
 - Tobias: Punktannotation korrigieren
