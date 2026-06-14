@@ -95,3 +95,25 @@ Alle 6 Mitarbeiter + Anabel
 - Anouk: Move Toolbar, Issue erstellen für WSL Fehler
 - Stiven: Zoombegrenzung fertig, Zoomgeschw. (auch als Einstellung)
 - David: Settings unter Windows (Schriftfarben)
+
+### Meeting — 11.06.2026
+Clara als Scrum Master
+
+**Anwesend:** 
+Alle 6 Mitarbeiter + Anabel + Kollege
+
+**Besprochenes:** zu Sprint 2
+- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%201%22)
+- Retrospective: Tests, openslide installation
+- Planning: Aufgabenverteilung für den nächsten Sprint, in Zukunft gößere Aufgaben angehen? (z.B. Genexpression anfangen, WSI Annotations vergrößerbar, Visualisierung tumor/ normales tissue Patientendaten)
+
+**Entscheidungen:** 
+- Diksheeta nächster Scrum Master
+
+**Nächste Schritte:**
+- Tobias: Punktannotation korrigieren
+- Clara: Icons, Welcome screen, toolbar neu gestalten ("draw" weglassen)
+- Diksheeta: PopUp label für links/rechts Klick
+- Anouk: Lesbarkeit von UI Texten -> Schriftgrößen einstellbar machen
+- Stiven: Dateienupload
+- David: Kreistool beschränken auf Bildgröße
