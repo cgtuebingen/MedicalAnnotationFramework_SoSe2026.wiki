@@ -91,7 +91,7 @@ Alle 6 Mitarbeiter + Anabel
 **Nächste Schritte:**
 - Tobias: Punktannotation korrigieren
 - Clara: Zoom Level Modular für alle Bilder, Begrenzung von Canvas Bewegung?
-- Diksheeta: PopUp, UX links/rechts Klick
+- Diksheetha: PopUp, UX links/rechts Klick
 - Anouk: Move Toolbar, Issue erstellen für WSL Fehler
 - Stiven: Zoombegrenzung fertig, Zoomgeschw. (auch als Einstellung)
 - David: Settings unter Windows (Schriftfarben)
@@ -108,12 +108,12 @@ Alle 6 Mitarbeiter + Anabel + Kollege
 - Planning: Aufgabenverteilung für den nächsten Sprint, in Zukunft gößere Aufgaben angehen? (z.B. Genexpression anfangen, WSI Annotations vergrößerbar, Visualisierung tumor/ normales tissue Patientendaten)
 
 **Entscheidungen:** 
-- Diksheeta nächster Scrum Master
+- Diksheetha nächster Scrum Master
 
 **Nächste Schritte:**
 - Tobias: Punktannotation korrigieren
 - Clara: Icons, Welcome screen, toolbar neu gestalten ("draw" weglassen)
-- Diksheeta: PopUp label für links/rechts Klick
+- Diksheetha: PopUp label für links/rechts Klick
 - Anouk: Lesbarkeit von UI Texten -> Schriftgrößen einstellbar machen
 - Stiven: Dateienupload
 - David: Kreistool beschränken auf Bildgröße
