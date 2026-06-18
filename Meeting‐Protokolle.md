@@ -117,3 +117,30 @@ Alle 6 Mitarbeiter + Anabel + Kollege
 - Anouk: Lesbarkeit von UI Texten -> Schriftgrößen einstellbar machen
 - Stiven: Dateienupload
 - David: Kreistool beschränken auf Bildgröße
+
+### Meeting — 18.06.2026
+Diksheetha als Scrum Master
+
+**Anwesend:** 
+Alle 6 Mitarbeiter + Anabel
+
+**Besprochenes:** zu Sprint 2
+- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%201%22)
+- Retrospective: 
+Verbesserungsvorschläge:
+- Früher anfangen und Ziel setzen was man in einer Woche geschafft haben sollte
+- Updates zwischen den sprints -> Kommunikation verbessern 
+
+- Planning: Mit Camelyon16 vertraut machen 
+**Nächste Schritte:**
+- Tobias: 2 Klicks für Polygon und Punkt Tool fixen
+- Clara: Logo und Welcome screen verbessern -> Inkscape
+- Diksheetha: Doppelklick für Label ändern & Annotation bei WSI Zoomen stabil halten
+- Anouk: Schriftgrößen fertig bearbeiten, 
+- Stiven: Camelyon16 research
+- David: Einlesen und overlayen, xml datei annotation laden 
+
+**Entscheidungen:** 
+- Anouk als nächster Scrum Master
+- 25.06. Treffen unter Studenten
+
