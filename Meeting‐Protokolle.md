@@ -124,14 +124,11 @@ Diksheetha als Scrum Master
 **Anwesend:** 
 Alle 6 Mitarbeiter + Anabel
 
-**Besprochenes:** zu Sprint 2
+**Besprochenes:** zu Sprint 3
 - Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%201%22)
-- Retrospective: 
-Verbesserungsvorschläge:
-- Früher anfangen und Ziel setzen was man in einer Woche geschafft haben sollte
-- Updates zwischen den sprints -> Kommunikation verbessern 
+- Retrospective: Früher anfangen und Ziel setzen was man in einer Woche geschafft haben sollte. Deshalb updates zwischen den sprints -> Kommunikation verbessern. 
+- Planning: Mit Camelyon16 vertraut machen und die noch ausstehenden Aufgaben vom letzten Sprint fertig bearbeiten.
 
-- Planning: Mit Camelyon16 vertraut machen 
 **Nächste Schritte:**
 - Tobias: 2 Klicks für Polygon und Punkt Tool fixen
 - Clara: Logo und Welcome screen verbessern -> Inkscape
