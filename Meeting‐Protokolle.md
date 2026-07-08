@@ -103,7 +103,7 @@ Clara als Scrum Master
 Alle 6 Mitarbeiter + Anabel + Kollege
 
 **Besprochenes:** zu Sprint 2
-- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%201%22)
+- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22)
 - Retrospective: Tests, openslide installation
 - Planning: Aufgabenverteilung für den nächsten Sprint, in Zukunft gößere Aufgaben angehen? (z.B. Genexpression anfangen, WSI Annotations vergrößerbar, Visualisierung tumor/ normales tissue Patientendaten)
 
@@ -125,7 +125,7 @@ Diksheetha als Scrum Master
 Alle 6 Mitarbeiter + Anabel
 
 **Besprochenes:** zu Sprint 3
-- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%201%22)
+- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%203%22)
 - Retrospective: Früher anfangen und Ziel setzen was man in einer Woche geschafft haben sollte. Deshalb updates zwischen den sprints -> Kommunikation verbessern. 
 - Planning: Mit Camelyon16 vertraut machen und die noch ausstehenden Aufgaben vom letzten Sprint fertig bearbeiten.
 
@@ -141,3 +141,25 @@ Alle 6 Mitarbeiter + Anabel
 - Anouk als nächster Scrum Master
 - 25.06. Treffen unter Studenten
 
+### Meeting — 02.07.2026
+Anouk als Scrum Master
+
+**Anwesend:** 
+Alle 6 Mitarbeiter + Anabel + Kollege
+
+**Besprochenes:** zu Sprint 4
+- Review: Vorstellen der bearbeiteten [Issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A%22Sprint%204%22)
+- Retrospective: zusätzliches Meeting nach einer Woche war gut für den Überblick und schnelleres Feedback -> weiter beibehalten, die Reviews sind im Moment noch etwas spät -> zeitiger reviewen
+- Planning: Aufgabenverteilung für den nächsten Sprint - Einarbeitung in Genexpression und die Aufgaben vom letzten Sprint fertig machen
+
+**Entscheidungen:** 
+- Stiven als nächster Scrum Master
+- 09.07. Treffen unter Studenten
+
+**Nächste Schritte:**
+- Tobias: Punkt Tool fixen und Speicherproblem bei den Einstellung
+- Clara: Logo und Welcome Screen neu gestalten und Darkmode Kontraste fixen
+- Diksheetha: Annotation stabil halten nochmal testen und mergen, Zurück und Vorwärtsfunktion
+- Anouk: Toolbargröße anpassen und Lineal an den Seiten hinzufügen
+- Stiven: Camelyon16 weiter bearbeiten 
+- David: in Genexpression Extension einlesen
