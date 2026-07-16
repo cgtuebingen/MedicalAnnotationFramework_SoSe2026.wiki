@@ -185,3 +185,30 @@ Alle 6 Mitarbeiter
 
 **Nächste Schritte:**
 weiterhin die tasks für den aktuellen Sprint bearbeiten
+
+### Meeting — 16.07.2026
+
+Stiven als Scrum Master
+
+**Anwesend:** Alle 6 Mitarbeiter + Anabel + Kollege
+
+**Besprochenes:** zu Sprint 5
+
+* Review: Vorstellen der bearbeiteten Issues
+* Retrospective: zusätzliches Meeting nach einer Woche war gut für den Überblick
+* Planning: Aufgabenverteilung für den nächsten Sprint - Einarbeitung in Genexpression und die Aufgaben vom letzten Sprint fertig machen
+
+**Entscheidungen:**
+
+* Tobias als nächster Scrum Master
+* 23.07. Treffen unter Studenten
+
+**Nächste Schritte:**
+
+* Tobias: Punkt Tool fixen und Speicherproblem bei den Einstellung Mouse start punkt
+* Clara: Darkmode Kontraste fixen und WSI files in eigen liste anzeigen
+* Diksheetha: Annotation stabil halten bei WSI
+* Anouk: Lineal an den Seiten hinzufügen und Schriftart
+* Stiven: Camelyon16 weiter bearbeiten
+* David: in Genexpression Extension einlesen
+
