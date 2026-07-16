@@ -163,3 +163,25 @@ Alle 6 Mitarbeiter + Anabel + Kollege
 - Anouk: Toolbargröße anpassen und Lineal an den Seiten hinzufügen
 - Stiven: Camelyon16 weiter bearbeiten 
 - David: in Genexpression Extension einlesen
+
+### Zwischenmeeting — 09.07.2026
+
+
+**Anwesend:** 
+Alle 6 Mitarbeiter
+
+**Besprochenes:** zu Sprint 4
+- aktueller Stand zu den zu bearbeiteten Issues
+- Sprintboard organisieren -> jeder muss darauf achten, Issues/PRs mit korrektem Sprint zu verlinken
+- bei tif datei Fehlermeldung + ABsturz ? 
+- toolbar anzeige bzw. wie verhält sich alles bei Fenstergrößenanpassung
+
+**Entscheidungen:** 
+- bei welcome screen: durch click datei öffnen
+- zurück / vor ein button (auch über tastenkombi)
+- rechtes Seitenpanel anpassbar machen/ verändern mglw in Zukunft
+- allg ziel? → Genexpression
+- Löschen der Datei möglich machen mit popup
+
+**Nächste Schritte:**
+weiterhin die tasks für den aktuellen Sprint bearbeiten
