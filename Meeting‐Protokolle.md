@@ -212,3 +212,13 @@ Stiven als Scrum Master
 * Stiven: Camelyon16 weiter bearbeiten
 * David: in Genexpression Extension einlesen
 
+### Zwischenmeeting — 23.07.2026
+
+**Anwesend:** Alle Mitarbeiter ohne Anouk
+
+**Besprochenes:** zu Sprint 5
+
+* aktueller Stand zu den zu bearbeiteten Issues
+
+**Nächste Schritte:** weiterhin die tasks für den aktuellen Sprint bearbeiten
+
