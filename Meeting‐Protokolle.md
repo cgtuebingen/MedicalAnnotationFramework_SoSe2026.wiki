@@ -222,3 +222,18 @@ Stiven als Scrum Master
 
 **Nächste Schritte:** weiterhin die tasks für den aktuellen Sprint bearbeiten
 
+### Meeting — 30.07.2026
+
+**Anwesend:** Alle Mitarbeitenden (David kam zu spät) + Anabel & Kollege
+**Besprochenes:** zu Sprint 6
+- Review: Vorstellung der bearbeiteten Issues
+- Retrospective: Jeder hat einen Aspekt genannt der beim Bearbeiten gut lief un einer der nicht so gut lief
+
+**Entscheidungen:** 
+- Finale Version: alle noch offenen Problem fertig machen
+- Präsentationsvorbereitung: nochmal ein Treffen zur weiter Planung 
+
+**Nächste Schritte:** 
+- angefangene Aufgaben vom letzten Sprint fertig machen
+- Clara: Zoom für Wsi und Bilder einheitlich, vor und zurück-Knöpfe erstellen
+
