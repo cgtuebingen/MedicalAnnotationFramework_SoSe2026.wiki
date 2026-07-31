@@ -236,4 +236,5 @@ Stiven als Scrum Master
 **Nächste Schritte:** 
 - angefangene Aufgaben vom letzten Sprint fertig machen
 - Clara: Zoom für Wsi und Bilder einheitlich, vor und zurück-Knöpfe erstellen
+- Präsentation vorbereiten
 
