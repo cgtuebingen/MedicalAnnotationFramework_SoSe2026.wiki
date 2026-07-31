@@ -224,7 +224,7 @@ Stiven als Scrum Master
 
 ### Meeting — 30.07.2026
 
-**Anwesend:** Alle Mitarbeitenden (David kam zu spät) + Anabel & Kollege
+**Anwesend:** Alle Mitarbeitenden (David per Telefon) + Anabel & Kollege
 **Besprochenes:** zu Sprint 6
 - Review: Vorstellung der bearbeiteten Issues
 - Retrospective: Jeder hat einen Aspekt genannt der beim Bearbeiten gut lief un einer der nicht so gut lief
