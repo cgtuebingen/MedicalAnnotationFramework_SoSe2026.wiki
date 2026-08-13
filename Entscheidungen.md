@@ -9,4 +9,10 @@ und verhindert, dass dieselbe Diskussion zweimal geführt wird.
 | Datum | Entscheidung | Begründung | Verworfene Alternativen |
 |---|---|---|---|
 | 30.04. | Gruppenaufteilung | Gruppe 1 (UI & Toolbar): Interesse + Erfahrung VL UX <br> Gruppe 2 (Annotation & Datenbank): Annotations Probleme beheben & Ahnung von Datenbank <br> Gruppe 3 (WSI & Zoom) verschieden Bilddaten sind grundlegend für breitere Nutzung der App| ... |
-|07.05.|Milestonenutzung als Sprintorganisation|damit man sieht welche Issues/ Ziele für einen Sprint sind|größere Überthemen als milestones|
+| 07.05.| Milestonenutzung als Sprintorganisation| damit man sieht welche Issues/ Ziele für einen Sprint sind| größere Überthemen als milestones|
+|...| Einzelne Punkte beim Polygon selber setzen| Das bisherige Polygontool ist eher ein Tracetool wie ein Tool zum erstellen von Polygons. Die Punkte werden automatisch in sehr kleinen Abständen gesetzt, dass macht es schwierig vernünftige Polygons mit wenig ecken zu malen. z.B. sind Drei- und Vierecke mit großer Fläche nicht möglich| es so wie es ist belassen |
+|...| Punktool einführe| ...| 
+|...| Mehre Annotationen malen bevor man speichert| ... | es so wie es ist belassen |
+|...| Enter zum Speichern der Annotationen| ... | Rechts- oder Linksklick |
+|...| Redesign der Startseite| Wir fanden das bisherige Design nicht schön und der Text war schwer zu lesen. Zudem hat uns gestört, dass die Texte "neues Projekt erstellen" & "Projekt öffnen" keine Funktion hatten| - |
+|...| Vor- und Zurückfunktion mit Strg Y/Z und Pfeilknöpfen| ...| - |
