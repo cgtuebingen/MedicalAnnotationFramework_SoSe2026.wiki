@@ -226,7 +226,7 @@ Stiven als Scrum Master
 
 **Anwesend:** Alle Mitarbeitenden (David per Telefon) + Anabel & Kollege
 **Besprochenes:** zu Sprint 6
-- Review: Vorstellung der bearbeiteten Issues
+- Review: Vorstellung der bearbeiteten [issues](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/issues?q=is%3Aissue%20milestone%3A"Sprint%206")
 - Retrospective: Jeder hat einen Aspekt genannt der beim Bearbeiten gut lief un einer der nicht so gut lief
 
 **Entscheidungen:** 
