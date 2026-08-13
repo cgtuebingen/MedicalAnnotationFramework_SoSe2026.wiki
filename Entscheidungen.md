@@ -13,6 +13,6 @@ und verhindert, dass dieselbe Diskussion zweimal geführt wird.
 |30.04| Einzelne Punkte beim Polygon selber setzen| Das bisherige Polygontool ist eher ein Tracetool wie ein Tool zum erstellen von Polygons. Die Punkte werden automatisch in sehr kleinen Abständen gesetzt, dass macht es schwierig vernünftige Polygons mit wenig ecken zu malen. z.B. sind Drei- und Vierecke mit großer Fläche nicht möglich| es so wie es ist belassen |
 |30.04| Punktool einführe| ...| 
 |...| Mehre Annotationen malen bevor man speichert| ... | es so wie es ist belassen |
-|...| Enter zum Speichern der Annotationen| ... | Rechts- oder Linksklick |
+|20.06| Enter zum Speichern der Annotationen| Mit dem Rechtsklick kann man bereits fertige Annotationen löschen, um diese Funktion nicht wieder zu überschreiben wurde sich für enter entschieden| Rechtsklick|
 |...| Redesign der Startseite| Wir fanden das bisherige Design nicht schön und der Text war schwer zu lesen. Zudem hat uns gestört, dass die Texte "neues Projekt erstellen" & "Projekt öffnen" keine Funktion hatten| - |
 |...| Vor- und Zurückfunktion mit Strg Y/Z und Pfeilknöpfen| ...| - |
