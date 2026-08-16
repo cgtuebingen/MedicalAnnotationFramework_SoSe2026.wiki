@@ -9,10 +9,10 @@ Die App ist in Python mit PyQt6 gebaut und besteht aus folgenden Hauptkomponente
 | Komponente | Ordner | Beschreibung |
 |---|---|---|
 | Hauptfenster | `taplt/` | ... |
-| ImageViewer / Canvas | `taplt/` | ... |
-| Annotation-Logik | `taplt/` | ... |
-| Datenbank (SQLite) | `taplt/` | ... |
-| WSI / OpenSlide | `taplt/` | ... |
+| ImageViewer / Canvas | `taplt/media_viewing-widgets/widgets` | ... |
+| Annotation-Logik | `taplt/ui` | ... |
+| Datenbank (SQLite) | `taplt/utils` | ... |
+| WSI / OpenSlide | `taplt/media_viewing-widgets/widgets` | ... |
 
 ## Wie starte ich die App?
 
@@ -21,5 +21,5 @@ Siehe [README](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe202
 ## Bekannte Probleme beim Einstieg
 
 - Neues Projekt anlegen ist noch nicht vollständig implementiert → Beispielprojekt nutzen
-- Annotations passen sich beim Zoomen noch nicht an
+- Annotations passen sich in WSI beim Zoomen noch nicht an
 - Labels können aktuell nur beim Anlegen eines Projekts definiert werden
