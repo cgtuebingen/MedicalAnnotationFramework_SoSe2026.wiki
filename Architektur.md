@@ -1,4 +1,4 @@
-# # Architektur & Codebase
+# Architektur & Codebase
 
 > Wird von den Studenten in Sprint 1 erarbeitet und hier dokumentiert.
 
