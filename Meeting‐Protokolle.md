@@ -238,3 +238,30 @@ Stiven als Scrum Master
 - Clara: Zoom für Wsi und Bilder einheitlich, vor und zurück-Knöpfe erstellen
 - Präsentation vorbereiten
 
+
+### **Meeting — 11.08.2026**
+
+**Anwesend:** Alle Mitarbeitenden außer David und Diksheetha
+
+**Besprochenes:** 
+- Vorstellen der aktuell bearbeiteten Issues
+- offene Aufgaben:
+    - Aktualisierung von Readme & Wiki
+    - Genexpression hinzufügen
+    - Fertigstellung der Laufenden Issues
+    - wird im nächsten Meeting konkretisiert
+- Start der Präsentationsplanung
+    - Liste mit allen implementierten Features erstellen
+    - Auswahl der Features (nächstes Meeting)
+
+**Entscheidungen:**
+- nächstes Meeting: 19.08.2026, 19 Uhr
+- Update von David und Diksheetha auf Discord einholen
+- Feature-Liste: jede Person erstellt eine Übersicht mit hinzugefügten Features
+
+**Nächste Schritte:**
+- Tobias: Architekur und Codebase im Wiki aktualisieren
+- Clara: einheitliches Zoomverhalten für WSI und Bilder fertigstellen
+- Anouk: Lineal an den Seiten fertigstellen
+- Stiven: Unterstützung für Punkt an Mauszeiger (branch: 2Klicks_56), Camelyon16 weiter bearbeiten
+- David & Diksheetha: Update auf Discord senden
