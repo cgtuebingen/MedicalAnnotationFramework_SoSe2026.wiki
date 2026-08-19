@@ -8,7 +8,7 @@ Die App ist in Python mit PyQt6 gebaut und besteht aus folgenden Hauptkomponente
 
 | Komponente | Ordner | Beschreibung |
 |---|---|---|
-| Hauptfenster | `taplt/` | ... |
+| Hauptfenster | `taplt/ui` | ... |
 | ImageViewer / Canvas | `taplt/media_viewing-widgets/widgets` | ... |
 | Annotation-Logik | `taplt/ui` | ... |
 | Datenbank (SQLite) | `taplt/utils` | ... |
