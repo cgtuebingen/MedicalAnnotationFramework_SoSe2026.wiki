@@ -265,3 +265,36 @@ Stiven als Scrum Master
 - Anouk: Lineal an den Seiten fertigstellen
 - Stiven: Unterstützung für Punkt an Mauszeiger (branch: 2Klicks_56), Camelyon16 weiter bearbeiten
 - David & Diksheetha: Update auf Discord senden
+
+
+### **Meeting — 19.08.2026**
+
+**Anwesend:** Alle Mitarbeitenden außer Clara
+
+**Besprochenes:**
+
+- Vorstellen der aktuell bearbeiteten Issues
+- offene Aufgaben:
+    - Cancelling of Annotations (Expl. esc button, during drawing)
+    - Ubuntu issue → wer kann es testen?
+- Präsentationsplanung
+    - Liste mit allen Bugfixes erstellen
+    - implementierte Features sind im Wiki unter [Entscheidungen](https://github.com/cgtuebingen/MedicalAnnotationFramework_SoSe2026/wiki/Entscheidungen) eingetragen
+- Toolbar Positionierung: überschneidet sich mit dem Lineal - ist das gewünscht oder soll sie daneben platziert werden?
+- Zoomverhalten: einheitliches Verhalten mit strg oder ohne?
+
+**Entscheidungen:**
+
+- nächstes Meeting: 24.08.2026, 19 Uhr
+- Präsentationsvorbereitung: gemeinsamer Ordner für Dokumente
+- Bugfix-Liste: jede Person trägt ihre Fixes in das geteilte Dokument ein
+- Toolbar Positionierung: Überschneidung mit Lineal ist in Ordnung, da sie sonst mehr vom Bild verdecken würde, außerdem ist sie verschiebbar
+- Zoomverhalten: Zoom **ohne strg**
+
+**Nächste Schritte:**
+
+- Tobias: Architekur und Codebase im Wiki aktualisieren
+- Clara: einheitliches Zoomverhalten für WSI und Bilder fertigstellen → ohne strg
+- Anouk: Lineal fertigstellen & mergen,  offene UI Issues bearbeiten
+- David & Stiven: Genexpressionen weiter bearbeiten
+- Diksheetha: Cancelling of Annotations mit esc
