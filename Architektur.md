@@ -9,10 +9,10 @@ Die App ist in Python mit PyQt6 gebaut und besteht aus folgenden Hauptkomponente
 | Komponente | Ordner | Beschreibung |
 |---|---|---|
 | Hauptfenster | `taplt/ui` | ... |
-| ImageViewer / Canvas | `taplt/media_viewing-widgets/widgets` | ... |
-| Annotation-Logik | `taplt/ui` | ... |
-| Datenbank (SQLite) | `taplt/utils` | ... |
-| WSI / OpenSlide | `taplt/media_viewing-widgets/widgets` | ... |
+| ImageViewer / Canvas | `taplt/media_viewing-widgets/widgets` | Klasse mit allen Funktionen, die für ein Image wichtig sind |
+| Annotation-Logik | `taplt/ui` | Ermöglicht es verschiedene Annotationen zu erstellen und zu speichern |
+| Datenbank (SQLite) | `taplt/utils` | Kreiert Datenbank für neue Projekte  und gewährt Zugriff  auf die Datenbanken bereits vorhandener Projekte|
+| WSI / OpenSlide | `taplt/media_viewing-widgets/widgets` | Klasse mit allen Funktionen, die für ein WSI wichtig sind |
 
 ## Wie starte ich die App?
 
