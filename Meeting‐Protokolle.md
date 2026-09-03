@@ -298,3 +298,25 @@ Stiven als Scrum Master
 - Anouk: Lineal fertigstellen & mergen,  offene UI Issues bearbeiten
 - David & Stiven: Genexpressionen weiter bearbeiten
 - Diksheetha: Cancelling of Annotations mit esc
+
+
+### **Meeting — 24.08.2026**
+
+**Anwesend:** Alle Mitarbeitenden
+
+**Besprochenes:**
+- aktueller Stand
+
+**Entscheidungen:**
+
+- nächstes Meeting: 03.09.2026, 19 Uhr
+
+
+**Nächste Schritte:**
+
+- Tobias: Architekur im Wiki aktualisieren
+- Clara: fix panning
+- Anouk: manual UI testing + py tests überarbeiten
+- David: Genexpression + Architektur im Wiki
+- Stiven: neuen Reiter für Genexpression in Sidebar
+- Diksheetha:  alle tools mit rechtsklick beenden um keine Probleme zu haben → links und rechts klick möglich
