@@ -315,7 +315,7 @@ Stiven als Scrum Master
 **Nächste Schritte:**
 
 - Tobias: Architekur im Wiki aktualisieren
-- Clara: fix panning
+- Clara: fix panning + darkmode rework
 - Anouk: manual UI testing + py tests überarbeiten
 - David: Genexpression + Architektur im Wiki
 - Stiven: neuen Reiter für Genexpression in Sidebar
