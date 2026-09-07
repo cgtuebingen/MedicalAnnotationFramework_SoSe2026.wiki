@@ -8,7 +8,7 @@ Die App ist in Python mit PyQt6 gebaut und besteht aus folgenden Hauptkomponente
 
 | Komponente | Ordner | Beschreibung |
 |---|---|---|
-| Hauptfenster | `taplt/ui` | ... |
+| Hauptfenster | `taplt/ui` | Das Hauptfenster(LabelingMainWindow) als _QMainWindow_ bietet die Basis für alle Visuellen Elemente. Hier sind File_display, Menubar, SeitenMenu verankert. Die Funktionen der einzelnen "Parteien" werden durch die Main Logik untereinander und mit der Datenbank verbunden. Über das Hauptfenster wird auch die Toolbar festgelegt und FileDialogs aufgerufen|
 | ImageViewer / Canvas | `taplt/media_viewing-widgets/widgets` | Klasse mit allen Funktionen, die für ein Image wichtig sind |
 | Annotation-Logik | `taplt/ui` | Ermöglicht es verschiedene Annotationen zu erstellen und zu speichern |
 | Datenbank (SQLite) | `taplt/utils` | Kreiert Datenbank für neue Projekte  und gewährt Zugriff  auf die Datenbanken bereits vorhandener Projekte|
