@@ -320,3 +320,26 @@ Stiven als Scrum Master
 - David: Genexpression + Architektur im Wiki
 - Stiven: neuen Reiter für Genexpression in Sidebar
 - Diksheetha:  alle tools mit rechtsklick beenden um keine Probleme zu haben → links und rechts klick möglich
+
+
+### **Meeting — 03.09.2026**
+
+**Anwesend:** Alle Mitarbeitenden außer Stiven
+
+**Besprochenes:**
+
+- aktueller Stand
+- Präsentationsvorbereitung
+- noch ausstehend: Zoom bei Genexpressionen & Canvas begrenzen (bei WSI)
+
+**Entscheidungen:**
+
+- nächstes Meeting: 09.09.2026, 19 Uhr
+- Readme wird zum Schluss überarbeitet (Bilder, neue Funktionen etc.)
+
+**Nächste Schritte:**
+
+- Tobias & Diksheetha: Präsentationsstruktur
+- Clara: darkmode rework
+- Anouk: manual UI testing & py tests überarbeiten, Lineal im Darkmode
+- David: Genexpression & erstellen von UI Issue (Pop Up Fenster für Skalierungsauswahl)
