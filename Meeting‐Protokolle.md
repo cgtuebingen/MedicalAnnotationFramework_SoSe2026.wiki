@@ -308,15 +308,13 @@ Stiven als Scrum Master
 - aktueller Stand
 
 **Entscheidungen:**
-
 - nächstes Meeting: 03.09.2026, 19 Uhr
-
 
 **Nächste Schritte:**
 
 - Tobias: Architekur im Wiki aktualisieren
 - Clara: fix panning + darkmode rework
-- Anouk: manual UI testing + py tests überarbeiten
+- Anouk: manual UI testing + py tests überarbeiten, Ubuntu/Linux Issue
 - David: Genexpression + Architektur im Wiki
 - Stiven: neuen Reiter für Genexpression in Sidebar
 - Diksheetha:  alle tools mit rechtsklick beenden um keine Probleme zu haben → links und rechts klick möglich
@@ -356,7 +354,7 @@ Stiven als Scrum Master
 
 **Entscheidungen:**
 
-- nächstes Meeting: 09.09.2026, 19 Uhr
+- nächstes Meeting: 17.09.2026, 17:30 Uhr
 - Meeting vor Ort: 22.09., 16:30 Uhr
 
 **Nächste Schritte:**
@@ -367,3 +365,51 @@ Stiven als Scrum Master
 - Anouk: UI Tests, Präsentation Learnings, Tools & Team
 - David: Genexpression
 - Stiven: Pop Up Issue
+
+
+### **Meeting — 17.09.2026**
+
+**Anwesend:** Alle Mitarbeitenden 
+
+**Besprochenes:**
+
+- aktueller Stand
+- Präsentation um eine Woche verschieben
+- Präsentationsvorbereitung
+    - jedes Team: was waren die Aufgaben (allgemein) und ein paar Sachen genauer erklären
+- Linux Fehlermeldung + Lösung
+
+**Entscheidungen:**
+
+- nächstes Meeting vor Ort: 22.09., 16:30 Uhr
+
+**Nächste Schritte:**
+
+- Tobias: Präsentation Future Outlook
+- Diksheetha: Annotationen verschieben sich nach speichern und neu öffnen des Projekts → fix
+- Clara: Clamping für Canvas
+- Anouk: Ubuntu/Linux Issue (Installationsbeschreibung im Readme anpassen)
+- David: Genexpression Zoom
+- Stiven: Genexpression Pop Up
+
+
+### **Meeting — 22.09.2026**
+
+**Anwesend:** Alle Mitarbeitenden 
+
+**Besprochenes:**
+
+- aktueller Stand
+- Präsentation: Aufteilung
+
+**Entscheidungen:**
+
+- nächstes Meeting vor Ort: 29.09., 17:30 Uhr
+
+**Nächste Schritte:**
+
+- Tobias: Settings lassen sich nicht öffnen → fix
+- Diksheetha: Annotationen verschieben sich nach speichern und neu öffnen des Projekts → fix
+- Clara: Panning ohne STRG, Raumbuchung
+- Anouk: Wiki (Protokolle hochladen), Readme (Bilder hochladen), Präsentation
+- David & Stiven: Genexpression
