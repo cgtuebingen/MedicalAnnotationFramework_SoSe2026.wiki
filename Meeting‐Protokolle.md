@@ -343,3 +343,27 @@ Stiven als Scrum Master
 - Clara: darkmode rework
 - Anouk: manual UI testing & py tests überarbeiten, Lineal im Darkmode
 - David: Genexpression & erstellen von UI Issue (Pop Up Fenster für Skalierungsauswahl)
+
+
+### **Meeting — 09.09.2026**
+
+**Anwesend:** Alle Mitarbeitenden 
+
+**Besprochenes:**
+
+- aktueller Stand
+- Präsentationsvorbereitung
+
+**Entscheidungen:**
+
+- nächstes Meeting: 09.09.2026, 19 Uhr
+- Meeting vor Ort: 22.09., 16:30 Uhr
+
+**Nächste Schritte:**
+
+- Tobias: Präsentation Key Features
+- Diksheetha: Timeline für Issues erstellen, Tooltip bei Annotationen verbessern
+- Clara: Präsentation Logo und Farbe, Raumbuchung für 22.09.
+- Anouk: UI Tests, Präsentation Learnings, Tools & Team
+- David: Genexpression
+- Stiven: Pop Up Issue
