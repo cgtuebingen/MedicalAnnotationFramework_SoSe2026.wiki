@@ -413,3 +413,35 @@ Stiven als Scrum Master
 - Clara: Panning ohne STRG, Raumbuchung
 - Anouk: Wiki (Protokolle hochladen), Readme (Bilder hochladen), Präsentation
 - David & Stiven: Genexpression
+
+
+### **Meeting — 29.09.2026**
+
+**Anwesend:** Alle Mitarbeitenden 
+
+**Besprochenes:**
+
+- aktueller Stand
+- Präsentationsstruktur
+- Wiki → Entscheidungen ergänzt
+
+**Entscheidungen:**
+
+- nächstes Meeting vor Ort: 30.09., 17 Uhr
+
+**Nächste Schritte:**
+
+- Tobias: Readme → Schreibfehler im 3. Bild korrigieren (”Suspisous” → “Suspicious”)
+- Clara & Anouk: Panning bugfix
+- David & Stiven: Genexpression, Genexpression bei Readme Usage ergänzen
+
+
+### **Meeting — 30.09.2026**
+
+**Anwesend:** Alle Mitarbeitenden 
+
+**Besprochenes:**
+
+- aktueller Stand
+- Präsentation
+- Genexpression & Panning gemerged
